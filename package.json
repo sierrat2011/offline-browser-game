@@ -1,0 +1,13 @@
+{
+  "name": "offline-browser-game",
+  "version": "1.0.0",
+  "description": "GOALS  -  STEPS I COMPLETED 1. created index.html file 2. created script.js file 3. created README",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
